@@ -1,0 +1,178 @@
+/* ----------------------------
+   Basic Reset
+-----------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: black
+    color: white;
+    line-height: 1.6;
+}
+
+/* ----------------------------
+   Navigation Bar
+-----------------------------*/
+.nav {
+    background: maroon;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.nav a:hover {
+    background: orange;
+    color: white;
+}
+
+/* ----------------------------
+   Section Styling
+-----------------------------*/
+section {
+    padding: 40px 20px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 1000px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+h1, h2 {
+    color: maroon;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* ----------------------------
+   Cyber Services
+-----------------------------*/
+#CyberServices {
+    background: #f0f0f0;
+}
+
+#CyberServices p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.services-container {
+    display: inline-block;
+    flex-direction: row;
+    gap: 15px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.service-card {
+    background: #ffffff;
+    padding: 15px 20px;
+    border-left: 5px solid maroon;
+    border-radius: 6px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+    font-size: 1rem;
+    font-weight: 500;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* ----------------------------
+   Products Section
+/* Products Section */
+#Products {
+    padding: 50px 20px;
+    background: #f9f9f9;
+}
+
+#Products h2 {
+    text-align: center;
+    color: maroon;
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+#Products p {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 1rem;
+}
+
+/* Vertical list for product cards */
+.product-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Individual product cards */
+.product-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 25px 20px;
+    border-left: 5px solid maroon; /* accent line for professional look */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.product-card h3 {
+    color: blue;
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+
+.product-card p {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Price styling */
+.price {
+    font-weight: bold;
+    color: maroon;
+    margin-top: 10px;
+}
+
+.price span {
+    font-weight: normal;
+    color: #222;
+}
+
+/* Services list inside product card */
+.services-list {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 10px;
+}
+
+.services-list li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
